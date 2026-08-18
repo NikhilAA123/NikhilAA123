@@ -54,13 +54,13 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=NikhilAA123&show_icons=true&include_all_commits=true&count_private=true&theme=dark&bg_color=0f172a&border_color=2dd4bf&hide_border=false&rank_icon=github" alt="GitHub Stats" height="190"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NikhilAA123&theme=github_dark" alt="GitHub Stats" height="190"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NikhilAA123&layout=compact&theme=dark&bg_color=0f172a&border_color=2dd4bf" alt="Top Languages" height="190"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NikhilAA123&theme=github_dark" alt="Top Languages" height="190"/>
 
 <img src="https://streak-stats.demolab.com?user=NikhilAA123&theme=dark&background=0f172a&ring=2dd4bf&fire=2dd4bf&sideNums=2dd4bf&sideLabels=94a3b8&dates=94a3b8&currStreakLabel=2dd4bf" alt="GitHub Streak" height="190"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=NikhilAA123&theme=onestar&no-bg=true&no-frame=true&row=2&column=4" alt="GitHub Trophies" height="190"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NikhilAA123&theme=github_dark" alt="GitHub Contribution Details" height="190"/>
 
 </div>
 
