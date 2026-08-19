@@ -87,7 +87,7 @@
 
 ## 📈 Contributions
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NikhilAA123&bg_color=0f172a&color=2dd4bf&line=2dd4bf&point=ffffff&area=true&hide_border=false&border_color=2dd4bf" alt="Contribution Graph" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NikhilAA123&theme=github_dark" alt="Contribution Graph" width="100%"/>
 
 ---
 
